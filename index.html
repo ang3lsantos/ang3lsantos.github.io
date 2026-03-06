@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sweet Cupcake Delight</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:0;
+            background-color:#ffe6f0;
+        }
+
+        header{
+            background:#ff99cc;
+            padding:15px;
+            text-align:center;
+            color:white;
+        }
+
+        .hero{
+            padding:20px;
+            background:white;
+            text-align:center;
+        }
+
+        .btn{
+            background:#ff66a3;
+            color:white;
+            padding:10px 15px;
+            text-decoration:none;
+            border-radius:5px;
+            border:none;
+            cursor:pointer;
+        }
+
+        h2{
+            text-align:center;
+            color:#cc0066;
+        }
+
+        .products{
+            display:flex;
+            justify-content:space-around;
+            padding:20px;
+        }
+
+        .card{
+            background:#ffb3d9;
+            width:30%;
+            padding:15px;
+            border-radius:10px;
+            text-align:center;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        footer{
+            background:#cc0066;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+
+        /* FORM PAGE */
+        #formPage{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .form-box{
+            background:white;
+            padding:30px;
+            border-radius:10px;
+            width:300px;
+            text-align:center;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+
+        .form-box input{
+            width:90%;
+            padding:10px;
+            margin:10px 0;
+        }
+
+        /* Hide main page first */
+        #mainPage{
+            display:none;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- FORM FIRST -->
+<div id="formPage">
+    <div class="form-box">
+        <h2>Enter Sweet Cupcake Delight</h2>
+        <form id="entryForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <button class="btn" type="submit">Enter</button>
+        </form>
+    </div>
+</div>
+
+<!-- CUPCAKE PAGE -->
+<div id="mainPage">
+
+<header>
+    <h1>Sweet Cupcake Delight!</h1>
+</header>
+
+<div class="hero">
+    <h2>Welcome to Sweet Cupcake Delight!</h2>
+    <p>We specialize in delicious, handcrafted cupcakes for all occasions.</p>
+    <a href="https://www.facebook.com/share/17BjjW6HFg/" target="_blank" class="btn">
+        Visit our Facebook Page
+    </a>
+</div>
+
+<h2>Our Delicious Cupcakes</h2>
+
+<div class="products">
+
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxJwmK-GkJYJhYWN_h1vfGxyu8Yxv7gqWTSA&s">
+        <h3>Chocolate Raspberry</h3>
+        <p>Price: ₱85</p>
+    </div>
+
+    <div class="card">
+        <img src="https://www.rainbownourishments.com/wp-content/uploads/2024/09/vegan-lemon-blueberry-cupcakes-1.jpg">
+        <h3>Lemon Blueberry</h3>
+        <p>Price: ₱80</p>
+    </div>
+
+    <div class="card">
+        <img src="https://www.reasonstoskipthehousework.com/wp-content/uploads/2015/10/candy-bar-cupcakes-6.jpg">
+        <h3>Candy Bar</h3>
+        <p>Price: ₱90</p>
+    </div>
+
+</div>
+
+<footer>
+    Contact us 
+    <a href="https://www.facebook.com/share/17BjjW6HFg/" target="_blank" style="color:white;">
+        here
+    </a>
+</footer>
+
+</div>
+
+<script>
+document.getElementById("entryForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    document.getElementById("formPage").style.display = "none";
+    document.getElementById("mainPage").style.display = "block";
+});
+</script>
+
+</body>
+</html>
+          
